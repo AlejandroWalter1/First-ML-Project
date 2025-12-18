@@ -1,0 +1,32 @@
+1. El presupuesto se está yendo a la nube (y a terceros), no al CPD propio
+Gartner prevé que el gasto mundial en nube pública llegue a US$ 723,4 mil millones en 2025, con un crecimiento del 21,5 % interanual, y que el 90 % de las organizaciones adopte modelos híbridos antes de 2027. (Gartner)
+IDC estima que en 2025 el gasto en infraestructura de nube (cloud) crecerá 33,3 %, mientras que la infraestructura “no cloud” (tradicional/on-premise) caerá un 4,9 %, hasta US$ 68.100 millones. (BizTechReports)
+En 1T-2024 IDC ya veía que la infraestructura de nube representaba 56,1 % del gasto total, con cloud creciendo 26,1 % en 2024 frente a solo 8,4 % de la infraestructura no cloud. (Datacenter Dynamics)
+Uptime Institute muestra que la proporción de cargas de trabajo en data centers corporativos bajó del 58 % en 2020 al 48 % en 2023, y los encuestados esperan solo 43 % en 2025; las nuevas cargas se desplazan sobre todo a colocation, hosting y cloud. (Uptime Institute Blog)
+Traducción: los workloads nuevos se van mayormente a cloud/colo, así que el CAPEX incremental ya no se justifica en ampliar CPDs propios.
+2. Economía: evitar CAPEX pesado y trasladar riesgo
+McKinsey insiste en que la economía de la nube es especialmente atractiva cuando se usa para evitar grandes inversiones de capital en data centers, además de lanzar capacidades más rápido y escalar con menos riesgo tecnológico. (McKinsey & Company)
+Uptime resume que las “odds económicas” están en contra del data center corporativo: las empresas buscan descargar el peso financiero y la complejidad organizativa de construir y operar capacidad propia, y los operadores especializados logran mejores costes gracias a economías de escala en equipamiento eléctrico y mecánico. (Uptime Institute Blog)
+Resultado: CFO + CIO prefieren contratos OPEX con cloud/colo antes que nuevos millones inmovilizados en obra civil, UPS, grupos electrógenos, etc.
+3. Energía, sostenibilidad y presión regulatoria
+IDC calcula que el consumo eléctrico global de data centers crecerá a un CAGR del 22,6 % entre 2022 y 2027, pasando de 320 TWh a 887 TWh, y que la sostenibilidad ya es un “top 3 initiative” para los operadores de CPD y seguirá siéndolo los próximos años. (Dell)
+McKinsey muestra que migrar aplicaciones a nubes hiperescalers y cerrar centros de datos propios puede reducir de forma significativa las emisiones de TI, porque los proveedores cloud operan instalaciones mucho más eficientes y con mayor proporción de energías renovables. (McKinsey & Company)
+Uptime añade que nuevas normas, como la reforma de la Directiva de Eficiencia Energética de la UE, trasladan obligaciones de reporte ambiental y eficiencia al operador del centro de datos, lo que hace el outsourcing todavía más atractivo. (Uptime Institute Blog)
+Conclusión: el combo energía cara + objetivos de carbono + reporting regulatorio desincentiva ampliar footprint on-premise salvo que sea imprescindible.
+4. Complejidad operativa y falta de talento especializado
+Uptime Institute habla de una “aguda escasez de personal” en la industria de data centers; externalizar permite que el problema de staffing y skills lo asuma el proveedor. (Uptime Institute Blog)
+IDC encuentra que más del 40 % de las organizaciones identifica a los CPUs como cuello de botella en su infraestructura on-prem, y que modernizar servidores y facilities para soportar cargas intensivas (AI, analytics, etc.) exige nuevas inversiones en potencia, cooling y habilidades. (Dell)
+En sus predicciones de infraestructura, IDC advierte además que muchas empresas subinvierten en skills frente a lo que gastan en cloud, datos y seguridad, lo que les impide capturar todo el valor de esas tecnologías. (IDC)
+Operar un CPD moderno con GPUs, alta densidad y esquemas de refrigeración avanzados se vuelve una tarea de nicho; muchos CIOs prefieren comprarlo “as a service”.
+5. Velocidad de innovación y modernización de aplicaciones
+McKinsey muestra que las empresas que adoptan bien la nube lanzan nuevas capacidades más rápido, escalan mejor y reducen riesgo tecnológico, usando la migración como palanca para racionalizar aplicaciones y datos. (McKinsey & Company)
+Gartner, en su forecast de nube, subraya que todos los segmentos cloud tendrán crecimientos de doble dígito en 2025, impulsados por casos de uso de GenAI y por plataformas de infraestructura y plataforma como servicio (CIPS) que integran IaaS+PaaS. (Gartner)
+El dinero se redirige hacia modernización de aplicaciones y plataformas cloud (PaaS, containers, data platforms) en lugar de continuar invirtiendo en sala blanca y ladrillo.
+6. Limitaciones físicas: potencia, cooling y acceso a hardware de IA
+BCG analiza el “boom” de construcción de data centers y concluye que el sector se enfrenta a restricciones de potencia disponible, retrasos en la conexión a red, limitaciones de suelo y agua y mayor oposición regulatoria, lo que encarece y ralentiza nuevos proyectos físicos. (BCG)
+Uptime señala que los grandes cloud providers (Microsoft, Google, Baidu, Tencent) han gastado miles de millones en asegurar GPUs para clústeres de entrenamiento de IA, generando escasez de chips; muchas empresas no podrán comprar los GPUs que necesitan y se verán obligadas a alquilarlos en la nube. (Uptime Institute Blog)
+Según IDC, el mercado de infraestructura de nube acelerada por GPU crecerá 46,8 % en 2025, impulsando aún más el gasto en cloud frente al on-premise clásico. (BizTechReports)
+Es decir, incluso el boom de IA beneficia sobre todo a los hiperescalers y operadores especializados, no tanto a nuevos CPDs corporativos tradicionales.
+7. Hacia modelos híbridos y selectivos, no a más metros cuadrados on-prem
+IDC e IDC/Dell destacan que, aunque los clouds privados on-prem siguen siendo relevantes para cargas sensibles o de alto rendimiento, la estrategia dominante es híbrida: combinar un core on-prem muy optimizado con cloud y servicios gestionados para el resto. (Dell)
+Gartner pronostica que estos modelos híbridos serán la norma para 9 de cada 10 organizaciones en los próximos años. (Gartner)
